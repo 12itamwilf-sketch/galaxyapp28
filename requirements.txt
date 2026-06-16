@@ -1,0 +1,5 @@
+streamlit
+fastai
+requests
+pillow
+huggingface_hub
